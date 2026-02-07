@@ -86,10 +86,10 @@ voided.host is built **for the Discord community** and shaped by user feedback.
 ## 🔗 Links
 
 * 🌐 Website: [https://voided.host](https://voided.host)
-* 📄 Docs: [https://voided.host/docs](https://docs.voided.host)
-* 📊 Status: [https://voided.host/status](https://status.voided.host)
-* 💬 Discord: [https://discord.gg/voided](https://discord.gg/Utp5q89MXa)
-* 🐙 GitHub: [https://github.com/voided](https://github.com/voidedhost)
+* 📄 Docs: [https://docs.voided.host](https://docs.voided.host)
+* 📊 Status: [https://status.voided.host](https://status.voided.host)
+* 💬 Discord: [https://discord.gg/Utp5q89MXa](https://discord.gg/Utp5q89MXa)
+* 🐙 GitHub: [https://github.com/voidedhost](https://github.com/voidedhost)
 
 ---
 
